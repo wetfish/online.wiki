@@ -1,3 +1,5 @@
+Tip: All bodies and items should be 120x150 PNG files with transparent backgrounds. Accompanying inventory icons should be 38x38 pixels. See the Cat Fish NPC as an example. https://github.com/wetfish/online/issues/123
+
 # Wetfish NPC Ideas
 ## Wetfish Hospital
 1. **Dr. Fish**
