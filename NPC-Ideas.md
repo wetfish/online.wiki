@@ -29,3 +29,18 @@ Tip: All bodies and items should be 120x150 PNG files with transparent backgroun
 3. **Jeff Beezos**
     - Is a bee????
     - Sells beekeeping equipment
+
+## Alien Planet
+1. **Brainworms** 
+    - YWNBAW 
+    - 5 mm of bone
+    - Idk, something scary
+    - Giant fake tits
+
+2. **James Cameron**
+    - Is a blue alien (with sunglasses)
+    - Sells cool glowy flowers and mushrooms
+
+3. **Jar Jar Twinks**
+    - Way too gay
+    - Promotes the gay agenda
