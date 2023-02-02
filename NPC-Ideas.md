@@ -30,6 +30,11 @@ Tip: All bodies and items should be 120x150 PNG files with transparent backgroun
     - Is a bee????
     - Sells beekeeping equipment
 
+4. **Jimmy Whales**
+    - The creator of wikipedia desperately needs your coral
+    - Is a whale, obviously
+
+
 ## Alien Planet
 1. **Brainworms** 
     - YWNBAW 
